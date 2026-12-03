@@ -1,4 +1,5 @@
 # Knowledge Agent · 个人知识中心
+
 把日常 AI 对话整理成有来源、可审核、可持续更新的 Markdown 笔记。
 
 ![Knowledge Agent：从对话、审核到可复用笔记](docs/assets/cover.svg)
@@ -30,7 +31,20 @@ npm run demo:product
 
 **演示全为合成内容，不需要 API Key，不调用模型，不读取真实聊天或现有笔记。** 写入只落在新建的私有临时目录；`Ctrl+C` 停止服务。安装依赖需要网络，演示运行不需要外部服务。`npm start` 也启动此演示。
 
-![真实演示界面：审核主题、查看来源和预览变更](docs/assets/demo-review.png)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="docs/assets/demo-review.png" alt="审核主题、查看来源和预览变更" width="100%" />
+      <br />
+      <sub>审核主题、查看来源与变更预览</sub>
+    </td>
+    <td width="50%" valign="top">
+      <img src="docs/assets/demo-saved.png" alt="保存记录与版本恢复" width="100%" />
+      <br />
+      <sub>保存记录与版本核对恢复</sub>
+    </td>
+  </tr>
+</table>
 
 *截图来自本仓库运行的合成演示。详细操作、临时数据位置与排障见 [演示指南](docs/demo.md)。*
 
